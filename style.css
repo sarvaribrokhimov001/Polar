@@ -494,7 +494,7 @@ margin-left: 10px;
     color: #0F0000;
 }
 
-.service_btn {
+.input_4 {
     width: 134px;
     height: 74px;
     color: #fff;
@@ -512,12 +512,12 @@ margin-left: 10px;
     color: #FFFFFF;
 }
 
-.service_btn:hover {
+.input_4:hover {
     background-color: #000;
     color: cyan;
 }
 
-.service_btn:active {
+.input_4:active {
     background-color: #000;
     color: blue;
 }
